@@ -76,6 +76,12 @@ it finishes, which can take as long as the upstream timeout (120 s by
 default). It is then counted at the time it arrived, so a window's count can
 still go up after the window has closed.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate
+the iteration of this project.
+
 ## License
 
 All original work in this repository is licensed under
